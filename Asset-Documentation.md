@@ -23,3 +23,6 @@ If you want physical displacement in viewport, in the Shader Settings, scroll do
 Finally, make sure that your viewport Display View is set to **Rec.709 - Technical**.
 
 ## Export Settings
+
+![texture_publisher_numbered](https://github.com/scottdmilner/dungeon-pipeline/assets/16693178/eae18d86-97c7-4e66-a1ab-e5487dbadb69)
+
