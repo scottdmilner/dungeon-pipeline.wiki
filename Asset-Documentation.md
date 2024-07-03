@@ -1,3 +1,18 @@
+# Maya
+
+## Using the model checker
+
+To use the model checker, launch it from the **LnD_Assets** shelf. It will open preconfigured with the things that we care about checking for. Feel free to use it to check other things—closing and then reopening the model checker will reset to the checkboxes to the options that are needed for export. 
+
+Select the geo you want to check, then press **Run Checks on Selected / All**. Use the **Select Error Nodes** buttons to highlight the problem areas.
+
+## Setting up Shading Groups/Texture Sets/Material Paths
+Before you export your asset, you need to make sure that your Shading Groups are set properly in Maya. These drive the `usdmaterialpath`, which in turn sets the names of your Texture Sets in Substance Painter and the names of your shaders in Houdini.
+
+To create a new Shading Group, select all of the geo you want in your shading group
+
+
+
 # Substance Painter
 
 ## New project dialog
