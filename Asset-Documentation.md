@@ -9,9 +9,23 @@ Select the geo you want to check, then press **Run Checks on Selected / All**. U
 ## Setting up Shading Groups/Texture Sets/Material Paths
 Before you export your asset, you need to make sure that your Shading Groups are set properly in Maya. These drive the `usdmaterialpath`, which in turn sets the names of your Texture Sets in Substance Painter and the names of your shaders in Houdini.
 
-To create a new Shading Group, select all of the geo you want in your shading group
+To create a new Shading Group, select all of the geo you want in your shading group, then right-click and click **Assign Favorite Material** > **Standard Surface**.
 
+<img src="https://github.com/scottdmilner/dungeon-pipeline/assets/16693178/a1dfc9b7-be96-4fef-b4d0-cf126b215ea7" width="300"/>
 
+Name the shading group by changing the *shadingEngine* name in the **Attribute Editor**. This will be the name that is used or the Texture Set in Substance Painter and the material name in Houdini/RenderMan, so make sure it's sufficiently descriptive.
+
+<img src="https://github.com/scottdmilner/dungeon-pipeline/assets/16693178/58d7200f-5096-493e-83ca-5261198f04ea" width="400"/>
+
+As you consider whether to make pieces of geo share a shading group or have separate shading groups, keep these things in mind:
+
+* UV Shells of different shadin groups should **not** share a UDIM.
+* Displacement shaders are turned on/off on a per-shading group level.
+* Normal map type (Standard or BumpRoughness, see below for details) is determined on a per-shading group level.
+
+## Exporting from Maya
+
+To export from Maya, simply select your geo and press the Export button in the **LnD_Assets** shelf. This will run the model checker to ensure that your model meets the necessary requirements. Then, select the asset and geometry variant that you are exporting to, and press **Export**. If your export is successful, you will receive a pop-up dialog with the location of the newly exported USD file.
 
 # Substance Painter
 
