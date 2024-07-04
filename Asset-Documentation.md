@@ -67,3 +67,26 @@ Finally, make sure that your viewport Display View is set to **Rec.709 - Technic
 9. Enable Material Variants. If you are exporting variants on the material, you can enable that here. If you leave it unchecked, the default material variant will be exported.
 10. Type the material variant name here. It must be lower case and have no spaces or dashes
 11. Press this button to export textures
+
+
+# Houdini
+
+## Building an asset in Solaris
+
+1. Open up the asset hipfile, by clicking the **Open Asset** shelftool (found on the *Solungeon* desktop). 
+1. Tab in a **LnD Component Builder** node, which will build the basic network you need (make sure it is the **LnD** version, ***not*** the normal Component Builder).
+   ![image](https://github.com/scottdmilner/dungeon-pipeline/assets/16693178/157314ca-9a91-49d8-a0c0-bff2ace4ed0e)
+1. Name your geometry variant. Double-click on the name of the **componentgeometryX** node and rename it to be more descriptive of your geometry variant. This can be as simple as **var1** or can be more descriptive of the variation of the geometry (ie **tall**, **spikey**, etc.)
+   ![image](https://github.com/scottdmilner/dungeon-pipeline/assets/16693178/a0fb2660-792b-4111-b0c7-e01ca9f4443c)
+1. On the Component Geometry node, go to **Advanced** > **Add GeomModelAPI** > **Draw Mode Color** and set the color that this asset should appear as when viewport textures are disabled (such as when animating in Maya).
+1. Dive into the Component Geometry node, and update the filepath on the **import_usd** node at the top of the node tree. **Make sure that your filepath starts with `$HIP/`.**
+1. Make changes to the dark green nodes as needed. Use the **move_above_ground_plane** transform node to make sure that the asset is positioned correctly relative to the origin. Adjust the **Percent to Keep** parameter on the**polyreduce** node to make the proxy geometry as low-poly as it can be while still having the correct form.
+1. On the **LnD Matlib** node, select the correct geometry and material variant, then press **Create Material Network(s)**. This will auto-generate material networks based off of what was exported from Substance Painter. Feel free to tweak and edit them as needed. Don't forget to use relative paths (ie `$HIP`) for all of your textures!
+1. If you need to configure displacement on your asset, displacement settings are found on the **LnD Component Config** node.
+1. There is a script in the component material node that will auto-assign your materials, so you don't need to modify that node. Note that the default displacement radius of **0** will result in no displacement.
+1. If you have more than one material variant, add additional **LnD Component Material** and **LnD Material Library** nodes into the stream underneath the first **LnD Component Material** node. ***Make sure to use the LnD version, not the normal version***. Create the materials for the variant in the second/third/fourth MatLib nodes as needed.
+   ![image](https://github.com/scottdmilner/dungeon-pipeline/assets/16693178/7b863b3e-e859-4bed-8bd9-ba6ae866d764)
+1. If you have more than one geometry variant, insert a **Component Geometry Variants** node above the **LnD Component Config** node. Then, create additional variant assets using the **LnD Component Geometry**, **LnD Material Library**, and **LnD Component Material** nodes. Make sure that you name your **LnD Component Geometry** nodes and set the **Draw Mode Color** on them.
+   ![image](https://github.com/scottdmilner/dungeon-pipeline/assets/16693178/bcc8d4a1-c183-4a08-b3e4-8009aba7ba16)
+1. On the **LnD Lookdev** node, position the camera appropriately and set the Cyclorama Width as needed.
+1. When you are ready to export your asset to the pipe, go to **Caching** on the **Component Output** node and and press **Save to Disk**, then **Add to Asset Gallery**. Your asset will then appear in the **Layout Asset Gallery** tab. If you need to publish changes to your asset, just press **Save to Disk** again.
