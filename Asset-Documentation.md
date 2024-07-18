@@ -25,7 +25,7 @@ As you consider whether to make pieces of geo share a shading group or have sepa
 
 ## Exporting from Maya
 
-To export from Maya, simply select your geo and press the Export button in the **LnD_Assets** shelf. This will run the model checker to ensure that your model meets the necessary requirements. Then, select the asset and geometry variant that you are exporting to, and press **Export**. If your export is successful, you will receive a pop-up dialog with the location of the newly exported USD file.
+To export from Maya, simply select your geo and press the Publish button in the **LnD_Assets** shelf. This will run the model checker to ensure that your model meets the necessary requirements. Then, select the asset and geometry variant that you are exporting to, and press **Publish**. If your publish is successful, you will receive a pop-up dialog with the location of the newly exported USD file.
 
 # Substance Painter
 
@@ -73,7 +73,7 @@ Finally, make sure that your viewport Display View is set to **Rec.709 - Technic
 
 ## Building an asset in Solaris
 
-1. Open up the asset hipfile, by clicking the **Open Asset** shelftool (found on the *Solungeon* desktop). 
+1. Open up the asset hipfile, by clicking the **Open Asset** shelftool (you may need to switch to the *Solungeon* desktop). 
 1. Tab in a **LnD Component Builder** node, which will build the basic network you need (make sure it is the **LnD** version, ***not*** the normal Component Builder).
    <br><img src="https://github.com/scottdmilner/dungeon-pipeline/assets/16693178/157314ca-9a91-49d8-a0c0-bff2ace4ed0e" width="300"/>
 1. Name your geometry variant. Double-click on the name of the **componentgeometryX** node and rename it to be more descriptive of your geometry variant. This can be as simple as **var1** or can be more descriptive of the variation of the geometry (ie **tall**, **spikey**, etc.)
