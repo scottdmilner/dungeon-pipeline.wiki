@@ -64,6 +64,7 @@ Finally, make sure that your viewport Display View is set to **Rec.709 - Technic
    <br><img src="https://rmanwiki.pixar.com/download/attachments/61609452/Bump-Roughness-Teapots.gif?version=1&modificationDate=1621647959202&api=v2" width="600"/>
 7. Set the Displacement Map source. This is disabled by default, but you can use displacement data from either the Height channel or the Displacement channel
 8. Info button. Hover over these for explanations of the dropdowns
+9. *Obsolete*
 10. Type the material variant name here. It must be lower case and have no spaces or dashes
 11. Press this button to export textures
 
