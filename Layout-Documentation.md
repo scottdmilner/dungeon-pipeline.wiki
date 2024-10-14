@@ -32,6 +32,7 @@ Layout node documentation can be found [here](https://www.sidefx.com/docs/houdin
 ## Lnd Cluster Builder
 
 The Lnd Cluster builder allows for multiple assets to be combined into one asset without removing any of the "builder" assets. It can by used by placing the Lnd Cluster builder node which will create a small node network. To add assets to this cluster plug the assets that you want to combine into the 2nd input of the graftstages node. Make sure to do any transformations and changes you need before the graftstages node. You must also name the Primitive node that is on the top left of the cluster which will become your asset name.
+![ClusterBuilder](https://github.com/user-attachments/assets/99077ac1-ea20-4378-8c95-d3acab2c6a18)
 
 ## Point Instancer Node
 
