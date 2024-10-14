@@ -29,6 +29,10 @@ I was not able to get the Instancer Primitive to automatically update, so you wi
 
 Layout node documentation can be found [here](https://www.sidefx.com/docs/houdini/nodes/lop/layout.html).
 
+## Lnd Cluster Builder
+
+The Lnd Cluster builder allows for multiple assets to be combined into one asset without removing any of the "builder" assets. It can by used by placing the Lnd Cluster builder node which will create a small node network. To add assets to this cluster plug the assets that you want to combine into the 2nd input of the graftstages node. Make sure to do any transformations and changes you need before the graftstages node. You must also name the Primitive node that is on the top left of the cluster which will become your asset name.
+
 ## Point Instancer Node
 
 The Point Instancer node is similar to the Layout node, but allows you to be more precise by defining specific locations instead of using brushes. To set this up, create geo, like a line or curve (with resample node) inside the instancer node with the points that you want to copy geo to. Then, plug in one or more assets into the second input to copy them to those points. If you want multiple variants of a single asset, duplicate the Asset Reference node and set the variant on the duplicate.
