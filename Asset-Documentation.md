@@ -91,7 +91,7 @@ Finally, make sure that your viewport Display View is set to **Rec.709 - Technic
 1. On the **LnD Lookdev** node, position the camera appropriately and set the Cyclorama Width as needed.
 1. When you are ready to export your asset to the pipe, go to **Caching** on the **Component Output** node and and press **Save to Disk**, then **Add to Asset Gallery**. Your asset will then appear in the **Layout Asset Gallery** tab. If you need to publish changes to your asset, just press **Save to Disk** again.
 
-## Exporting an asset for Unreal
-Before exporting to Unreal you need to add a Render UV Variant node into the component output node of the asset. This adds a variant that packs the UVs. Double click the component output node and connect a Render UV Variant node to the first input stage.
+## Fixing UVs for Unreal
+To fix UVs in Unreal you need to add a Render UV Variant node into the component output node of the asset. This adds a variant that packs the UVs. Double click the component output node and connect a Render UV Variant node to the first input stage. Then save the asset to disk again.
 
 ![2024-10-30_19-34_1](https://github.com/user-attachments/assets/011ecdf1-0ed8-4fcf-b497-2ea57e5233f4)
