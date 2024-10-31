@@ -93,4 +93,5 @@ Finally, make sure that your viewport Display View is set to **Rec.709 - Technic
 
 ## Exporting an asset for Unreal
 Before exporting to Unreal you need to add a Render UV Variant node into the component output node of the asset. This adds a variant that packs the UVs. Double click the component output node and connect a Render UV Variant node to the first input stage.
+
 ![2024-10-30_19-30](https://github.com/user-attachments/assets/6ed04613-52b5-419f-b514-afc3080f2105)
