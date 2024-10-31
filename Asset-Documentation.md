@@ -90,3 +90,8 @@ Finally, make sure that your viewport Display View is set to **Rec.709 - Technic
    <br><img src="https://github.com/scottdmilner/dungeon-pipeline/assets/16693178/bcc8d4a1-c183-4a08-b3e4-8009aba7ba16" width="500"/>
 1. On the **LnD Lookdev** node, position the camera appropriately and set the Cyclorama Width as needed.
 1. When you are ready to export your asset to the pipe, go to **Caching** on the **Component Output** node and and press **Save to Disk**, then **Add to Asset Gallery**. Your asset will then appear in the **Layout Asset Gallery** tab. If you need to publish changes to your asset, just press **Save to Disk** again.
+
+## Exporting an asset for Unreal
+Before exporting to Unreal you need to add a Render UV Variant node into the component output node of the asset. This adds a variant that packs the UVs. Double click
+![2024-10-30_19-30](https://github.com/user-attachments/assets/6ed04613-52b5-419f-b514-afc3080f2105)
+ the component output node and connect a Render UV Variant node to the first input stage.
