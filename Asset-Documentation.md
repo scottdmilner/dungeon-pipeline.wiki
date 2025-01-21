@@ -96,5 +96,3 @@ To fix UVs in Unreal you need to add a Render UV Variant node into the component
 
 ![2024-10-30_19-34_1](https://github.com/user-attachments/assets/011ecdf1-0ed8-4fcf-b497-2ea57e5233f4)
 
-## Basic Asset Pipeline
-Create Model in Maya, and run the model checker in the LnD_Assets tab.
