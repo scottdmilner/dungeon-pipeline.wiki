@@ -95,3 +95,6 @@ Finally, make sure that your viewport Display View is set to **Rec.709 - Technic
 To fix UVs in Unreal you need to add a Render UV Variant node into the component output node of the asset. This adds a variant that packs the UVs. Double click the component output node and connect a Render UV Variant node to the first input stage. Then save the asset to disk again.
 
 ![2024-10-30_19-34_1](https://github.com/user-attachments/assets/011ecdf1-0ed8-4fcf-b497-2ea57e5233f4)
+
+## Basic Asset Pipeline
+Create Model in Maya, and run the model checker in the LnD_Assets tab.
