@@ -29,6 +29,18 @@ I was not able to get the Instancer Primitive to automatically update, so you wi
 
 Layout node documentation can be found [here](https://www.sidefx.com/docs/houdini/nodes/lop/layout.html).
 
+## LnD Asset Cluster
+
+The LnD Asset Cluster node allows you to quickly construct an cluster out of asset reference nodes, then use that cluster like you would an asset. First, use Asset Reference nodes to construct your cluster and feed that into the Asset Cluster node. Make sure that **Make Instanceable** is checked on all of these Asset Reference nodes:
+
+![image](https://github.com/user-attachments/assets/9e367af9-be81-40cc-9f06-1e9618bd7093)
+
+Next, pass the Asset Cluster node into the second input of a new Asset Reference node. Do not mark this one as instanceable. Make sure that the Destination Primitive starts with `` `@PATH`/ ``. You can then manipulate the cluster as if it were a single asset.
+
+![image](https://github.com/user-attachments/assets/53d0e776-a184-43d1-9288-376dff4d416a)
+
+
+
 ## Lnd Cluster Builder
 
 The Lnd Cluster builder allows for multiple assets to be combined into one asset without removing any of the "builder" assets. It can by used by placing the Lnd Cluster builder node which will create a small node network. To add assets to this cluster plug the assets that you want to combine into the 2nd input of the graftstages node. Make sure to do any transformations and changes you need before the graftstages node. You must also name the Primitive node that is on the top left of the cluster which will become your asset name.
